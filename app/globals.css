@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-paper text-charcoal font-sans-jp antialiased;
+    font-feature-settings: "palt";
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-serif-jp text-navy;
+  }
+
+  ::selection {
+    @apply bg-gold/30 text-navy;
+  }
+
+  :focus-visible {
+    outline: 2px solid #b79a5b;
+    outline-offset: 3px;
+  }
+}
+
+@layer utilities {
+  .eyebrow {
+    @apply font-sans-en text-xs tracking-wide3 uppercase text-gold;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .text-pretty {
+    text-wrap: pretty;
+  }
+}
