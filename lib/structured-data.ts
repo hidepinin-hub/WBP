@@ -5,7 +5,7 @@ export function organizationJsonLd() {
     "@context": "https://schema.org",
     "@type": "LegalService",
     name: siteConfig.nameJa,
-    alternateName: siteConfig.nameEn,
+    alternateName: [siteConfig.nameEn, "ホワイトブリッジパートナーズ", "ホワイトブリッジ"],
     url: siteConfig.url,
     description: siteConfig.description,
     email: siteConfig.email,

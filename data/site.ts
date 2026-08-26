@@ -6,8 +6,7 @@ export const siteConfig = {
   taglineSecondary: "信頼をつむぎ、未来をともに。",
   description:
     "社会保険労務士法人ホワイトブリッジパートナーズは、対話を通じて経営者と組織の中にある答えに辿り着く伴走者です。信頼をつむぎながら、制度と人、経営と現場のあいだに橋をかけます。",
-  // TODO: 本番公開までに正式なURLへ差し替えてください
-  url: "https://www.whitebridge-partners.jp",
+  url: "https://sr-wbp.jp",
   email: "hello@sr-wbp.jp",
   // 電話番号は非掲載の方針のため、サイト上には表示しません
   headOfficeAddress: "山形県山形市旅篭町2丁目2-26 庄司ビル5階",
