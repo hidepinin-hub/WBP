@@ -56,6 +56,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
+  verification: {
+    google: "xX4FzpEO86InkeFP_yqrrap78E06l8zrVGquo4tzQrg",
+  },
 };
 
 export default function RootLayout({
